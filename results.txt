@@ -1,0 +1,29 @@
+serial...
+time based seed: 1764944701
+Estimated value of π = 3.141404
+Total time: 0.033876 seconds
+Serial time: 0.033876 s
+
+OpenMP...
+OpenMP  1 threads → 0.474928 s
+OpenMP  2 threads → 0.453322 s
+OpenMP  4 threads → 0.489982 s
+OpenMP  8 threads → 0.482307 s
+OpenMP 16 threads → 0.456804 s
+
+MPI...
+MPI  1 processes → 0.016889 s
+MPI  2 processes → 0.008778 s
+MPI  4 processes → 0.008525 s
+MPI  8 processes → 0.011352 s
+MPI 16 processes → 0.008842 s
+
+CUDA...
+CUDA 64x64        → 0.017066 s
+CUDA 128x128      → 0.015677 s
+CUDA 256x256      → 0.014958 s
+CUDA 256x512      → 0.015041 s
+CUDA 512x512      → 0.015072 s
+
+
+
